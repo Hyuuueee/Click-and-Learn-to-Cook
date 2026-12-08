@@ -370,27 +370,27 @@ img {
 }
 
 #chicken-page::before {
-    background-image: url("images/chickenbg.jpg");
+    background-image: url("IMAGES/chickenbg.jpg");
 }
 
 #pork-page::before {
-    background-image: url("images/porkbg.jpg");
+    background-image: url("IMAGES/porkbg.jpg");
 }
 
 #beef-page::before {
-    background-image: url("images/beefbg.jpg");
+    background-image: url("IMAGES/beefbg.jpg");
 }
 
 #fish-page::before {
-    background-image: url("images/fishbg.jpg");
+    background-image: url("IMAGES/fishbg.jpg");
 }
 
 #seafoods-page::before {
-    background-image: url("images/seafoodbg.jpg");
+    background-image: url("IMAGES/seafoodbg.jpg");
 }
 
 #vegetables-page::before {
-    background-image: url("images/vegetablesbg.jpg");
+    background-image: url("IMAGES/vegetablesbg.jpg");
 }
 
 .category-header {
